@@ -1,0 +1,6 @@
+{
+  "name": "Edge Computing Healthcare Simulator",
+  "description": "Interactive browser-based educational simulator demonstrating on-device clinical edge computing across three medical sensor case studies.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
